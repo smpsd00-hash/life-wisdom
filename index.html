@@ -223,8 +223,9 @@ const saved=()=>{try{return JSON.parse(localStorage.getItem(savedKey)||"[]")}cat
 function persist(ids){localStorage.setItem(savedKey,JSON.stringify(ids))}
 function dayIndex(){const d=new Date();return Math.floor((Date.UTC(d.getFullYear(),d.getMonth(),d.getDate())/86400000))}
 function initDaily(){currentDaily=data[dayIndex()%data.length];document.getElementById("dailyQuote").textContent=currentDaily.q;document.getElementById("dailyNote").textContent=currentDaily.s}
-function renderChips(){document.getElementById("chips").innerHTML=cats.map(c=>`<button class="chip ${c===active?"active":""}" onclick="setCat(${JSON.stringify(c)})">${c}</button>`).join("")}
+function renderChips(){document.getElementById("chips").innerHTML=cats.map(c=>`<button type="button" class="chip ${c===active?"active":""}" data-category="${c}" aria-pressed="${c===active}">${c}</button>`).join("")}
 function setCat(c){active=c;renderChips();renderCards()}
+document.getElementById("chips").addEventListener("click",event=>{const chip=event.target.closest("button[data-category]");if(!chip)return;setCat(chip.dataset.category)});
 function ageLens(x,band){
  if(band==="lower")return {label:"低年級練習",meaning:`${x.s} 可以先從看得見、做得到的小事開始。`,task:`試著做一件事：${x.e}`,question:"如果是我，我會怎麼做？我可以先做哪一個小動作？",skill:"認識感受、理解簡單規則、練習友善行動"};
  if(band==="upper")return {label:"高年級思辨",meaning:`${x.s} 想一想：不同的人可能有不同的感受與理由。`,task:`把這個想法帶進生活：${x.e}`,question:`${x.r} 如果別人有不同看法，我能如何理解並說明自己的選擇？`,skill:"觀點取替、價值判斷、自主決策與行動"};
