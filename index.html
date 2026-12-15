@@ -4,8 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="theme-color" content="#f6f3eb">
-<meta name="description" content="人生智慧小學堂：每日一句、金句閱讀、生活實踐與反思，陪伴學生、教師與家長一起成長。">
-<title>人生智慧小學堂｜每天一點智慧，每天一點成長</title>
+<meta name="description" content="人生智慧小學堂：114則人生智慧金句，提供國小分齡閱讀、生活實踐、SEL微型教學活動與親師共讀引導。">
+<title>人生智慧小學堂｜分齡閱讀、生活實踐與 SEL 教學</title>
 <style>
 :root{--paper:#f6f3eb;--card:#fffefa;--ink:#25372f;--muted:#69766e;--green:#496b58;--green2:#e8efe8;--gold:#c39b55;--line:#e5e1d7;--shadow:0 14px 40px #26392d12;--radius:22px}
 *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-family:ui-sans-serif,system-ui,-apple-system,"Noto Sans TC","Microsoft JhengHei",sans-serif;line-height:1.7}
@@ -15,23 +15,39 @@ header{padding:20px 0;border-bottom:1px solid #e8e3d9;background:#f8f6f0e8;posit
 .hero{padding:64px 0 42px;display:grid;grid-template-columns:1.2fr .8fr;gap:36px;align-items:center}.eyebrow{color:var(--green);font-size:12px;letter-spacing:.2em;font-weight:800}.hero h1{font-size:clamp(34px,5vw,58px);line-height:1.18;letter-spacing:.02em;margin:14px 0}.hero h1 span{color:var(--green)}.hero p{color:var(--muted);max-width:600px;margin:0 0 24px}.hero-actions{display:flex;gap:12px;flex-wrap:wrap}.btn{border:0;border-radius:999px;padding:11px 19px;background:var(--green);color:white;font-weight:700;box-shadow:0 6px 16px #496b5825}.btn.secondary{background:transparent;color:var(--green);border:1px solid #9caf9f;box-shadow:none}.hero-art{min-height:270px;border-radius:32px;background:linear-gradient(145deg,#dce8dc,#f3e8d1);position:relative;overflow:hidden;display:grid;place-items:center}.sun{position:absolute;width:190px;height:190px;border-radius:50%;background:#f8e5b9;right:12%;top:15%;opacity:.9}.hill{position:absolute;bottom:-50px;width:120%;height:180px;border-radius:50% 50% 0 0;background:#78927d;transform:rotate(-9deg)}.hill.two{bottom:-90px;left:-25%;background:#496b58;transform:rotate(8deg)}.hero-quote{z-index:1;position:relative;text-align:center;padding:24px;color:#263d30;font-family:Georgia,"Noto Serif TC",serif}.hero-quote b{display:block;font-size:clamp(23px,3vw,34px);line-height:1.5}.hero-quote small{display:block;margin-top:12px;letter-spacing:.16em}
 .daily{margin:8px auto 54px;background:var(--green);color:#fff;border-radius:var(--radius);padding:30px 34px;display:grid;grid-template-columns:1fr auto;gap:20px;align-items:center;box-shadow:var(--shadow)}.daily .tag{color:#d9e5d8;font-size:12px;letter-spacing:.18em}.daily h2{font-family:"Noto Serif TC",serif;font-size:clamp(23px,3vw,34px);line-height:1.5;margin:8px 0}.daily p{color:#e0e9e0;margin:0}.daily-actions{display:flex;gap:9px;flex-wrap:wrap}.daily .btn{background:#f8f4e9;color:var(--green);box-shadow:none}.daily .btn.secondary{border-color:#b8cabb;color:white;background:transparent}
 .section-head{display:flex;align-items:end;justify-content:space-between;gap:20px;margin:48px 0 18px}.section-head h2{margin:0;font-size:27px}.section-head p{margin:4px 0 0;color:var(--muted);font-size:14px}
-.controls{background:#fffefa;border:1px solid var(--line);border-radius:18px;padding:16px;display:grid;grid-template-columns:1.5fr 1fr;gap:12px;margin-bottom:16px}.searchbox{position:relative}.searchbox input{width:100%;border:1px solid var(--line);background:#fff;border-radius:12px;padding:12px 14px 12px 42px;outline:none}.searchbox:before{content:"⌕";position:absolute;left:15px;top:5px;font-size:25px;color:var(--muted)}select{border:1px solid var(--line);border-radius:12px;background:white;padding:10px 12px;color:var(--ink);width:100%}
+.controls{background:#fffefa;border:1px solid var(--line);border-radius:18px;padding:16px;display:grid;grid-template-columns:1.5fr 1fr 1fr;gap:12px;margin-bottom:16px}.searchbox{position:relative}.searchbox input{width:100%;border:1px solid var(--line);background:#fff;border-radius:12px;padding:12px 14px 12px 42px;outline:none}.searchbox:before{content:"⌕";position:absolute;left:15px;top:5px;font-size:25px;color:var(--muted)}select{border:1px solid var(--line);border-radius:12px;background:white;padding:10px 12px;color:var(--ink);width:100%}
 .chips{display:flex;gap:8px;flex-wrap:wrap;margin:14px 0 22px}.chip{border:1px solid var(--line);background:#fffefa;color:var(--muted);padding:7px 13px;border-radius:999px;font-size:13px}.chip.active{background:var(--green2);color:var(--green);border-color:#b7c9b8;font-weight:700}
 .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.quote-card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:21px;box-shadow:0 5px 20px #26392d08;display:flex;flex-direction:column;min-height:260px;transition:.2s}.quote-card:hover{transform:translateY(-3px);box-shadow:var(--shadow)}.card-top{display:flex;justify-content:space-between;align-items:center;gap:8px}.category{font-size:11px;color:var(--green);background:var(--green2);padding:4px 9px;border-radius:99px}.heart{border:0;background:transparent;color:#a3aaa3;font-size:22px;padding:0 4px}.heart.saved{color:#bd6c64}.quote-card blockquote{font-family:"Noto Serif TC",serif;font-size:20px;line-height:1.6;margin:18px 0 12px;font-weight:700}.explain{color:var(--muted);font-size:14px;margin:0 0 12px}.example{background:#f4f2eb;border-radius:12px;padding:11px 13px;font-size:13px;color:#53645a;margin-top:auto}.example b{color:var(--green)}.card-actions{display:flex;gap:8px;margin-top:13px}.textbtn{border:0;background:transparent;color:var(--green);padding:3px 0;font-size:13px;font-weight:700}
 .reflection{margin:56px 0;background:#e9eee7;border-radius:var(--radius);padding:28px;display:grid;grid-template-columns:.8fr 1.2fr;gap:28px;align-items:center}.reflection h2{font-size:26px;margin:6px 0}.reflection p{color:#607166;margin:0}.prompt{background:#fffefa;border:1px solid #dce4d9;border-radius:16px;padding:20px}.prompt strong{font-family:"Noto Serif TC",serif;font-size:19px}.prompt small{display:block;color:var(--muted);margin-top:8px}
 .audience{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:20px 0 55px}.aud-card{background:#fffefa;border:1px solid var(--line);border-radius:17px;padding:19px}.aud-card .emoji{font-size:24px}.aud-card h3{margin:8px 0 4px}.aud-card p{color:var(--muted);font-size:14px;margin:0}
 footer{border-top:1px solid var(--line);padding:26px 0 36px;color:var(--muted);font-size:13px}.footerrow{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
-.empty{grid-column:1/-1;text-align:center;padding:42px;color:var(--muted);background:#fffefa;border:1px dashed var(--line);border-radius:18px}
+.practice-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}.practice-bottom{display:grid;grid-template-columns:1.1fr .9fr;gap:16px;margin-top:16px}.practice-card{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:23px;box-shadow:0 5px 20px #26392d08}.practice-card h3{margin:8px 0 10px;font-size:20px}.practice-kicker{font-size:11px;letter-spacing:.16em;color:var(--green);font-weight:800}.weekly-card{background:linear-gradient(145deg,#edf2e9,#fffefa)}.weekly-meta{display:flex;justify-content:space-between;align-items:center;margin:14px 0;color:var(--muted);font-size:12px}.status-pill{background:#f4ead7;color:#85652e;border-radius:99px;padding:4px 10px}.status-pill.done{background:#e1eee2;color:#3f6b4b}.field-label{display:block;font-size:13px;font-weight:700;color:var(--green);margin:12px 0 5px}.practice-card textarea,.practice-card select{width:100%;border:1px solid var(--line);border-radius:11px;background:white;padding:10px 12px;color:var(--ink);resize:vertical}.practice-card .btn{margin-top:12px}.privacy-note{display:block;color:var(--muted);font-size:11px;margin-top:10px}.stats-row{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:16px 0 20px}.stats-row div{background:#f3f3ed;border-radius:12px;padding:12px;text-align:center}.stats-row strong{display:block;font-size:25px;color:var(--green)}.stats-row span{font-size:11px;color:var(--muted)}.record-head{display:flex;justify-content:space-between;align-items:center;gap:10px}.record-head h3{font-size:16px}.record-actions{display:flex;gap:10px}.journal-list{display:grid;gap:9px}.journal-entry{border:1px solid var(--line);border-radius:12px;padding:12px}.journal-entry time{font-size:11px;color:var(--muted)}.journal-entry b{display:block;margin:3px 0}.journal-entry p{font-size:13px;color:var(--muted);margin:4px 0;white-space:pre-wrap}.entry-delete{border:0;background:transparent;color:#9b5e57;font-size:12px;padding:2px}.empty-note{font-size:13px;color:var(--muted);padding:12px;background:#f5f3ed;border-radius:10px}.toolkit-item{padding:11px 0;border-bottom:1px solid var(--line)}.toolkit-item:last-of-type{border:0}.toolkit-item p{font-size:13px;color:var(--muted);margin:4px 0}.empty{grid-column:1/-1;text-align:center;padding:42px;color:var(--muted);background:#fffefa;border:1px dashed var(--line);border-radius:18px}
 .modal{position:fixed;inset:0;background:#17251f80;display:none;place-items:center;padding:20px;z-index:30}.modal.show{display:grid}.modalbox{background:#fffefa;border-radius:22px;padding:26px;max-width:620px;width:100%;max-height:85vh;overflow:auto;box-shadow:var(--shadow)}.modalbox h2{margin-top:0}.modalbox p{color:var(--muted)}.close{float:right;border:0;background:#eef1eb;border-radius:50%;width:34px;height:34px;font-size:20px}
-@media(max-width:800px){.hero{grid-template-columns:1fr;padding-top:42px}.hero-art{min-height:220px}.grid{grid-template-columns:repeat(2,1fr)}.reflection{grid-template-columns:1fr}.daily{grid-template-columns:1fr}.controls{grid-template-columns:1fr}.audience{grid-template-columns:1fr 1fr}.navlinks{gap:10px}.navlinks a:nth-child(2){display:none}}
+@media(max-width:800px){.practice-grid,.practice-bottom{grid-template-columns:1fr}.controls{grid-template-columns:1fr 1fr}.searchbox{grid-column:1/-1}.hero{grid-template-columns:1fr;padding-top:42px}.hero-art{min-height:220px}.grid{grid-template-columns:repeat(2,1fr)}.reflection{grid-template-columns:1fr}.daily{grid-template-columns:1fr}.controls{grid-template-columns:1fr}.audience{grid-template-columns:1fr 1fr}.navlinks{gap:10px}.navlinks a:nth-child(2){display:none}}
 @media(max-width:540px){.wrap{width:min(100% - 26px,1120px)}.navlinks a{font-size:12px}.brand strong{font-size:15px}.grid{grid-template-columns:1fr}.audience{grid-template-columns:1fr}.daily{padding:24px}.hero h1{font-size:38px}.section-head{align-items:start;flex-direction:column}}
-@media print{header,.hero-actions,.controls,.chips,.daily-actions,.card-actions,.heart,footer,.reflection{display:none!important}body{background:white}.quote-card{break-inside:avoid;box-shadow:none}.grid{grid-template-columns:repeat(2,1fr)}}
+@media print{header,.hero-actions,.controls,.chips,.daily-actions,.card-actions,.heart,footer,.reflection,.practice-card button{display:none!important}body{background:white}.quote-card{break-inside:avoid;box-shadow:none}.grid{grid-template-columns:repeat(2,1fr)}}
+
+.lesson-tools{display:grid;grid-template-columns:1fr 1fr 1fr;gap:12px;background:#fffefa;border:1px solid var(--line);padding:15px;border-radius:16px;margin:18px 0}
+.lesson-tools input,.lesson-tools select{width:100%;border:1px solid var(--line);border-radius:11px;background:white;padding:11px 12px;color:var(--ink)}
+.lesson-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:16px 0 30px}
+.lesson-card{background:var(--card);border:1px solid var(--line);border-radius:17px;padding:18px;display:flex;flex-direction:column;gap:9px;box-shadow:0 5px 20px #26392d08}
+.lesson-card .lesson-meta{font-size:11px;color:var(--green);font-weight:800;letter-spacing:.08em}
+.lesson-card h3{font-family:"Noto Serif TC",serif;font-size:18px;line-height:1.55;margin:0}
+.lesson-card p{font-size:13px;color:var(--muted);margin:0}
+.lesson-card .textbtn{margin-top:auto;text-align:left}
+.lesson-intro{background:#e9eee7;border-radius:16px;padding:18px 20px;color:#53645a;margin:14px 0}
+.lesson-count{font-size:13px;color:var(--muted);margin:10px 0}
+.lesson-sheet{border:1px solid var(--line);border-radius:12px;padding:14px;margin:12px 0;background:#fff}
+.lesson-sheet .write-line{height:30px;border-bottom:1px solid #c9c9c0}
+@media(max-width:800px){.lesson-tools{grid-template-columns:1fr 1fr}.lesson-grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:540px){.lesson-tools,.lesson-grid{grid-template-columns:1fr}}
+
 </style>
 </head>
 <body>
 <header><div class="wrap nav">
 <a class="brand" href="#"><span class="brandmark">知</span><span><strong>人生智慧小學堂</strong><small>LIFE WISDOM · GROW EVERY DAY</small></span></a>
-<nav class="navlinks"><a href="#library">智慧選讀</a><a href="#reflection">每日反思</a><a href="#about">使用指南</a><a href="#saved" id="savedNav">我的收藏 ♡</a></nav>
+<nav class="navlinks"><a href="#library">智慧選讀</a><a href="#practice">智慧實踐</a><a href="#teaching">教學資源</a><a href="#reflection">每日反思</a><a href="#about">使用指南</a><a href="#saved" id="savedNav">我的收藏 ♡</a></nav>
 </div></header>
 <main class="wrap">
 <section class="hero">
@@ -42,20 +58,45 @@ footer{border-top:1px solid var(--line);padding:26px 0 36px;color:var(--muted);f
 
 <section id="library">
 <div class="section-head"><div><div class="eyebrow">WISDOM LIBRARY</div><h2>智慧選讀</h2><p>依照生活情境，找到此刻需要的一句提醒。</p></div><div id="count" style="color:var(--muted);font-size:13px"></div></div>
-<div class="controls"><div class="searchbox"><input id="search" type="search" placeholder="搜尋金句、關鍵字或生活情境……" aria-label="搜尋金句"></div><select id="audience" aria-label="選擇閱讀版本"><option value="all">所有閱讀版本</option><option value="student">學生容易懂</option><option value="adult">教師與家長思考</option></select></div>
+<div class="controls"><div class="searchbox"><input id="search" type="search" placeholder="搜尋金句、關鍵字或生活情境……" aria-label="搜尋金句"></div><select id="gradeBand" aria-label="選擇學生年級"><option value="lower">低年級｜一、二年級</option><option value="middle" selected>中年級｜三、四年級</option><option value="upper">高年級｜五、六年級</option></select><select id="audience" aria-label="選擇閱讀版本"><option value="student">學生分齡閱讀</option><option value="adult">教師與家長引導</option><option value="all">快速瀏覽</option></select></div>
 <div class="chips" id="chips"></div><div class="grid" id="cards"></div>
+</section>
+
+
+<section id="practice">
+<div class="section-head"><div><div class="eyebrow">TURN WISDOM INTO ACTION</div><h2>智慧實踐站</h2><p>讀一句、做一件、記錄一次改變。你的學習紀錄只保存在目前這台裝置的瀏覽器。</p></div></div>
+<div class="practice-grid">
+ <article class="practice-card weekly-card"><div class="practice-kicker">THIS WEEK · 本週智慧挑戰</div><h3 id="weeklyTitle">本週挑戰</h3><p id="weeklyDesc"></p><div class="weekly-meta"><span id="weeklyWeek"></span><span id="weeklyStatus" class="status-pill">尚未完成</span></div><label class="field-label" for="weeklyNote">我做了什麼？（可簡單記下一個例子）</label><textarea id="weeklyNote" rows="3" placeholder="例如：今天我先聽完同學的想法，再說出自己的意見……"></textarea><button class="btn" id="weeklyDone" onclick="completeWeekly()">完成本週挑戰</button><small class="privacy-note">完成狀態與文字只存在這個瀏覽器，可隨時修改或清除。</small></article>
+ <article class="practice-card"><div class="practice-kicker">MY REFLECTION · 我的成長筆記</div><h3>記錄一次生活實踐</h3><label class="field-label" for="journalQuote">今天想到的智慧</label><select id="journalQuote"></select><label class="field-label" for="journalAction">我做了什麼／我想嘗試什麼</label><textarea id="journalAction" rows="3" placeholder="寫下一個具體行動……"></textarea><label class="field-label" for="journalFeeling">我的感受或收穫</label><textarea id="journalFeeling" rows="2" placeholder="例如：我發現先冷靜一下，溝通會更順利。"></textarea><button class="btn" onclick="saveJournal()">儲存成長紀錄</button></article>
+</div>
+<div class="practice-bottom">
+ <article class="practice-card"><div class="practice-kicker">MY GROWTH · 成長足跡</div><div class="stats-row"><div><strong id="journalCount">0</strong><span>筆實踐紀錄</span></div><div><strong id="savedCount">0</strong><span>則收藏金句</span></div><div><strong id="challengeCount">0</strong><span>累計挑戰完成</span></div></div><div class="record-head"><h3>最近的成長筆記</h3><div class="record-actions"><button class="textbtn" onclick="exportJournal()">匯出紀錄</button><button class="textbtn" onclick="clearJournal()">清除紀錄</button></div></div><div id="journalList" class="journal-list"><p class="empty-note">完成一次實踐後，紀錄就會出現在這裡。</p></div></article>
+ <article class="practice-card toolkit-card"><div class="practice-kicker">TEACHER & FAMILY TOOLKIT</div><h3>親師共學工具箱</h3><div class="toolkit-item"><b>📚 班級晨光 5 分鐘</b><p>讀金句 1 分鐘 → 連結經驗 1 分鐘 → 討論選擇 2 分鐘 → 寫下一個行動 1 分鐘。</p></div><div class="toolkit-item"><b>🏡 親子睡前對話</b><p>今天哪件事讓你印象深刻？你怎麼處理？如果再一次，你還想怎麼做？</p></div><div class="toolkit-item"><b>🌱 一週行動回顧</b><p>肯定具體努力，不比較孩子；一起討論遇到的困難與下一個小步驟。</p></div><button class="btn secondary" onclick="printToolkit()">列印共學引導單</button></article>
+</div>
+</section>
+
+
+<section id="teaching">
+ <div class="section-head"><div><div class="eyebrow">TEACHING & SEL TOOLKIT · PHASE 5</div><h2>智慧課程與教師教學資源</h2><p>從 114 則金句延伸微型教學活動，讓閱讀連結情緒、人際與生活行動。</p></div></div>
+ <div class="lesson-intro"><b>教學建議：</b>每次 10–15 分鐘，採用「讀金句 → 連結經驗 → 思考選擇 → 練習行動 → 回顧反思」。以下活動為可調整的教學草案，教師可依班級文化、學生需求及實際情境調整。</div>
+ <div class="lesson-tools"><input id="lessonSearch" type="search" placeholder="搜尋金句或教學關鍵字" aria-label="搜尋教學活動"><select id="lessonGrade" aria-label="選擇教學年段"><option value="lower">低年級｜一、二年級</option><option value="middle" selected>中年級｜三、四年級</option><option value="upper">高年級｜五、六年級</option></select><select id="lessonSkill" aria-label="選擇 SEL 能力"><option value="all">全部 SEL 能力</option><option value="自我覺察">自我覺察</option><option value="自我管理">自我管理</option><option value="社會覺察">社會覺察</option><option value="人際技巧">人際技巧</option><option value="負責任的決定">負責任的決定</option></select></div>
+ <div class="lesson-count" id="lessonCount">載入教學活動中……</div><div class="lesson-grid" id="lessonCards"></div>
+ <div class="practice-card"><div class="practice-kicker">TEACHER RESOURCE · 教師備課提醒</div><h3>讓金句成為對話起點，而不是標準答案</h3><p>引導學生從自身經驗出發，允許不同觀點；討論善良、忍耐、放下或責任時，也要兼顧安全、界線與求助。若學生分享涉及霸凌、傷害或安全風險的經驗，應依校內輔導及通報流程處理，不以課堂討論取代專業協助。</p><button class="btn secondary" onclick="printLessonOverview()">列印教學活動總覽</button></div>
 </section>
 
 <section class="reflection" id="reflection"><div><div class="eyebrow">PAUSE & REFLECT</div><h2>讀一句，想一想。</h2><p>閱讀不只是記住文字，更重要的是把智慧帶進生活。每天花一分鐘，問問自己：我可以怎麼做？</p></div><div class="prompt"><strong id="promptText">今天遇到不順心的事時，我可以怎麼讓自己先冷靜下來？</strong><small id="promptHint">試著想一個明天就能做到的小行動。</small><div style="margin-top:14px"><button class="btn secondary" onclick="newPrompt()">換一個反思問題</button></div></div></section>
 
 <section id="about"><div class="section-head"><div><div class="eyebrow">READ · THINK · PRACTICE</div><h2>不同身分，都能找到自己的閱讀方式</h2><p>同一句智慧，可以陪伴不同年齡的人練習不同的能力。</p></div></div>
 <div class="audience">
-<div class="aud-card"><div class="emoji">🌱</div><h3>給學生</h3><p>先讀懂意思，再想想在教室、操場、家裡可以怎麼做。從小小行動練習尊重、勇氣與責任。</p></div>
-<div class="aud-card"><div class="emoji">📚</div><h3>給教師</h3><p>可作為晨光時間、班級經營、生命教育與社會情緒學習（SEL）的引導素材。</p></div>
+<div class="aud-card"><div class="emoji">🌱</div><h3>低年級｜看見與模仿</h3><p>用短句、圖像化情境與具體行動理解智慧。引導孩子說出感受，練習一個做得到的小行動。</p></div>
+<div class="aud-card"><div class="emoji">🌿</div><h3>中年級｜思考與選擇</h3><p>從校園與家庭情境出發，辨認問題、比較做法，說明自己的選擇與理由。</p></div>
+<div class="aud-card"><div class="emoji">🌳</div><h3>高年級｜觀點與實踐</h3><p>練習換位思考、分析不同立場與價值衝突，將理念轉化為自主行動。</p></div>
+<div class="aud-card"><div class="emoji">📚</div><h3>給教師</h3><p>可作為晨光時間、班級經營、生命教育與社會情緒學習（SEL）的引導素材；先連結經驗，再討論選擇與行動。</p></div>
 <div class="aud-card"><div class="emoji">🏡</div><h3>給家長</h3><p>把金句變成親子對話，不急著說教，先聽聽孩子的想法，再一起找出可實踐的方法。</p></div>
 </div></section>
+<section class="reflection" aria-label="親師共讀建議"><div><div class="eyebrow">A SIMPLE ROUTINE</div><h2>五分鐘共讀流程</h2><p>不必一次談很多，讓孩子有機會說出自己的經驗，並選擇一個可行的小行動。</p></div><div class="prompt"><strong>讀一句 → 聽經驗 → 問理由 → 選行動 → 回顧改變</strong><small>教師可用於晨光／班級討論；家長可用於晚餐或睡前對話。避免把金句當成標準答案，也不以道理壓過孩子的感受。</small></div></section>
 </main>
-<footer><div class="wrap footerrow"><span>© <span id="year"></span> 人生智慧小學堂 · 每天一點智慧，每天一點成長</span><span>收藏內容僅儲存在目前使用的瀏覽器，不會上傳個人資料。</span></div></footer>
+<footer><div class="wrap footerrow"><span>© <span id="year"></span> 人生智慧小學堂 · 每天一點智慧，每天一點成長</span><span>收藏與學習紀錄僅儲存在目前使用的瀏覽器，不會上傳個人資料。</span></div></footer>
 <div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" onclick="if(event.target===this)closeModal()"><div class="modalbox"><button class="close" onclick="closeModal()" aria-label="關閉">×</button><div class="eyebrow">READ & REFLECT</div><h2 id="modalTitle"></h2><div id="modalBody"></div></div></div>
 <script>
 const data = [
@@ -93,7 +134,86 @@ const data = [
 {c:"工作與領導",q:"真正的領導力，不是讓別人害怕你，而是讓別人願意相信你。",s:"好的帶領者會聽大家的想法，也會說到做到。",e:"班級幹部答應協助同學，就記得完成承諾。",a:"以一致、透明與可信賴的行動建立影響力。",r:"我的哪些行動能讓別人更信任我？"},
 {c:"自渡與渡人",q:"自渡是一種能力，渡人是一種格局。",s:"先學會照顧自己，也有能力幫助需要的人。",e:"自己整理好書包後，再協助同學找到遺失的課本。",a:"先建立自我照顧與自我負責，再將能力轉化為支持他人的力量。",r:"我現在需要先照顧好自己的哪一部分？又能幫助誰？"},
 {c:"自渡與渡人",q:"先安頓好自己，才有能力溫暖別人。",s:"先讓自己有精神、有好心情，才更能照顧別人。",e:"累了先休息，恢復精神後再和弟妹一起玩。",a:"自我照顧不是自私，而是維持長期助人能力的基礎。",r:"最近我有好好休息、照顧自己的身心嗎？"},
-{c:"自渡與渡人",q:"真正的富足，不是擁有多少，而是能為多少人帶來價值。",s:"分享知識、幫助別人，也是一種很棒的收穫。",e:"學會一道數學題後，耐心教會還不懂的同學。",a:"將專業與資源轉化為公共價值，擴大正向影響。",r:"我的一項能力，可以如何幫助身邊的人？"}
+{c:"自渡與渡人",q:"真正的富足，不是擁有多少，而是能為多少人帶來價值。",s:"分享知識、幫助別人，也是一種很棒的收穫。",e:"學會一道數學題後，耐心教會還不懂的同學。",a:"將專業與資源轉化為公共價值，擴大正向影響。",r:"我的一項能力，可以如何幫助身邊的人？"},
+{c:"格局與修養",q:"真正的從容，是心裡有方向，腳下有步伐。",s:"知道自己要往哪裡走，就不容易被旁人的聲音帶著跑。",e:"準備比賽時，專心練習自己的項目，不一直猜別人會不會得名。",a:"協助學生或團隊釐清共同目標，避免被短期雜音牽動。",r:"最近有什麼聲音讓我分心？我真正重視的目標是什麼？"},
+{c:"格局與修養",q:"有分寸的善意，比沒有界線的討好更長久。",s:"對別人好，也要記得照顧自己的感受。",e:"朋友想借你的東西，但你也需要使用，可以說明原因並約定時間。",a:"鼓勵互助，同時尊重個人界線與資源限制。",r:"我如何在友善與照顧自己之間取得平衡？"},
+{c:"格局與修養",q:"不急著回應，是給自己思考的空間。",s:"聽到讓你不舒服的話，可以先停一下再回答。",e:"收到同學的生氣訊息，先放下手機，等心情平穩再回覆。",a:"運用暫停技巧，降低衝突升高的機率。",r:"我可以用什麼方式，替自己創造回應前的停頓？"},
+{c:"格局與修養",q:"真正的自信，不需要靠貶低別人來證明。",s:"你可以肯定自己，也可以欣賞別人的優點。",e:"稱讚同學畫得好，不會讓自己的作品變差。",a:"營造彼此欣賞而非比較貶抑的環境。",r:"我今天看見誰的優點？我有沒有說出來？"},
+{c:"格局與修養",q:"心胸寬廣，不代表沒有原則。",s:"可以包容不同想法，但遇到傷害或不公平仍要勇敢表達。",e:"看到同學被欺負，找老師協助，而不是假裝沒看見。",a:"區分包容差異與容忍傷害，必要時啟動支持機制。",r:"哪些事情可以包容？哪些事情需要明確說不？"},
+{c:"格局與修養",q:"真正的體面，是尊重別人，也不委屈自己。",s:"不嘲笑別人，也不讓別人隨便欺負自己。",e:"有人取笑你的外表，可以清楚說「這樣說讓我不舒服」。",a:"以尊嚴為核心建立互相尊重的互動規範。",r:"我如何在尊重別人的同時保護自己的尊嚴？"},
+{c:"格局與修養",q:"看得遠的人，願意為重要的事多等一點。",s:"重要的成果通常需要時間，不一定馬上看得到。",e:"練習樂器時，每天進步一點，不因一次彈不好就放棄。",a:"培養延宕滿足與長期投入的能力。",r:"哪一件重要的事值得我持續累積？"},
+{c:"格局與修養",q:"能承認不知道，是學習真正開始的時候。",s:"不懂沒有關係，願意問、願意學就會慢慢懂。",e:"上課聽不懂時舉手請老師再說一次。",a:"建立允許提問與承認不確定的學習氛圍。",r:"最近有什麼問題，我一直不好意思提出來？"},
+{c:"眼界與格局",q:"不要只看眼前的一步，也要想想下一步會走向哪裡。",s:"做決定前，想想可能帶來什麼結果。",e:"玩遊戲前先完成作業，避免晚上太晚睡。",a:"引導預測行動後果，提升自我管理能力。",r:"我今天的一個選擇，會如何影響明天？"},
+{c:"眼界與格局",q:"真正的遠見，是看見眼前看不見的需要。",s:"除了自己方便，也想想別人是否需要幫忙。",e:"排隊時替拿很多東西的人留出方便的位置。",a:"從需求觀察培養同理與公共意識。",r:"我今天注意到誰可能需要協助？"},
+{c:"眼界與格局",q:"把問題看大一點，答案往往不只一種。",s:"遇到困難時，試著多想幾個方法。",e:"積木一直倒，可以改變底座，不只是一直往上堆。",a:"鼓勵多元策略與系統性思考。",r:"同一個困難，我還能提出哪兩種解法？"},
+{c:"眼界與格局",q:"別只問誰對誰錯，也問怎樣才能讓事情更好。",s:"找出問題後，想想下一步可以怎麼改善。",e:"小組報告出錯後，一起整理流程，讓下次更順利。",a:"由責備導向轉為修復與改進導向。",r:"我能提出什麼具體方法，讓事情往前走？"},
+{c:"眼界與格局",q:"看見別人的長處，是拓展自己眼界的開始。",s:"欣賞別人的優點，也能讓自己學到新方法。",e:"同學很會整理筆記，請教他怎麼安排重點。",a:"將同儕差異視為學習資源。",r:"我想向誰學習哪一項能力？"},
+{c:"眼界與格局",q:"不必每一場競賽都參加，選擇值得的方向更重要。",s:"不是每件事都要爭第一，先想想自己真正想做好什麼。",e:"社團活動很多，選擇最喜歡且能投入的兩項。",a:"協助設定優先順序，避免過度承諾。",r:"我現在最重要的三件事是什麼？"},
+{c:"眼界與格局",q:"懂得換位思考，世界就不只一個答案。",s:"試著站在別人的角度想一想，可能會有新發現。",e:"同學不願分享文具，也許他正在使用或擔心弄丟。",a:"透過觀點取替理解行為脈絡，不急於貼標籤。",r:"如果我是對方，我可能會有什麼感受？"},
+{c:"放下與止損",q:"不是每一次失去，都是人生的損失。",s:"有時候放棄不適合的事，才能把時間留給更好的選擇。",e:"發現某種讀書方法不適合自己，改用另一種方式。",a:"鼓勵依據證據調整策略，而非把堅持等同固執。",r:"我是否需要調整一個已經不合適的方法？"},
+{c:"放下與止損",q:"停止責怪自己，是重新負責的開始。",s:"一直罵自己不會讓事情變好，想辦法補救才有幫助。",e:"打翻水杯後先擦乾，再想辦法下次拿穩。",a:"引導從自責轉向承擔、修復與預防。",r:"我可以怎麼補救？下次如何避免重演？"},
+{c:"放下與止損",q:"有些答案，需要時間慢慢沉澱。",s:"不必每件事都馬上想通，可以先休息再思考。",e:"和朋友鬧彆扭，先冷靜一晚，隔天再好好談。",a:"提供情緒緩衝，避免急於定論。",r:"哪件事值得我先放一放，等心情穩定再處理？"},
+{c:"放下與止損",q:"把注意力從遺憾移回可以改變的地方。",s:"過去不能重來，但現在可以做一個新選擇。",e:"忘了準備美勞材料，先向老師說明，再建立提醒清單。",a:"將反芻思考轉化為可執行的修正行動。",r:"此刻我還能做哪一件有幫助的事？"},
+{c:"放下與止損",q:"離開不健康的互動，不等於逃避問題。",s:"如果有人一直傷害你，可以離開並找可信任的人幫忙。",e:"網路群組有人持續嘲笑你，保存訊息並告訴師長或家長。",a:"區分逃避與安全撤離，對持續傷害應求助。",r:"當互動不安全時，我可以向誰求助？"},
+{c:"放下與止損",q:"不必把每個人的期待，都變成自己的責任。",s:"別人希望你做的事，不一定都適合你。",e:"朋友希望你陪他玩，但你需要休息，可以誠實說明。",a:"辨識自我責任與他人期待，練習合理拒絕。",r:"哪些責任是我的？哪些期待不需要由我承擔？"},
+{c:"放下與止損",q:"結束一段爭執，可以從改變自己的下一句話開始。",s:"你不一定能控制對方，但可以選擇不再用傷人的話回應。",e:"吵架時改說「我們先停一下，等一下再談」。",a:"運用降溫語句中止衝突循環。",r:"下一次爭執時，我想用哪一句話暫停衝突？"},
+{c:"人際與溝通",q:"先聽懂，再回應；先理解，再判斷。",s:"聽完別人的話，才知道他真正想說什麼。",e:"同學說不想參加活動，先問問原因，而不是立刻批評。",a:"使用開放式提問，降低誤解。",r:"我最近有沒有太快下結論？"},
+{c:"人際與溝通",q:"不同意見可以並存，彼此尊重才能同行。",s:"大家想法不一樣，也能一起完成事情。",e:"小組有人想畫海報、有人想做簡報，分工整合兩種想法。",a:"將差異轉化為互補，建立合作共識。",r:"我們的不同想法，如何變成團隊優勢？"},
+{c:"人際與溝通",q:"批評事情，不否定一個人的價值。",s:"可以說哪裡需要改進，不要說別人很糟糕。",e:"把「你很笨」改成「這一步我們再檢查一次」。",a:"示範具體、可行為化且不羞辱的回饋。",r:"我可以如何把一句批評改成有幫助的建議？"},
+{c:"人際與溝通",q:"道歉不是示弱，而是願意為自己的行為負責。",s:"做錯事時，真誠道歉並努力補救。",e:"不小心撞到同學，先關心他，再道歉並協助整理。",a:"道歉應包含承認影響、表達歉意與修復行動。",r:"我的道歉是否有包含具體補救？"},
+{c:"人際與溝通",q:"謝謝說出口，關係就多一分溫度。",s:"別人幫助你時，真心說聲謝謝。",e:"同學幫忙撿起掉落的課本，記得向他道謝。",a:"建立具體表達感謝的日常文化。",r:"我想對誰說謝謝？因為他做了什麼？"},
+{c:"人際與溝通",q:"善意的提醒，要選對時間與方式。",s:"想提醒別人時，私下、好好說，通常比當眾責備好。",e:"同學上課一直講話，下課時輕聲提醒他。",a:"兼顧訊息內容、時機與關係安全。",r:"我能怎麼提醒別人，讓他比較願意聽？"},
+{c:"人際與溝通",q:"真正的合作，是讓每個人都有參與的機會。",s:"不要只有一個人做完全部工作，大家都可以出一份力。",e:"小組討論時輪流發言，也邀請安靜的同學分享。",a:"設計公平參與機制，避免少數人壟斷任務。",r:"我有沒有留空間讓每個人表達？"},
+{c:"人際與溝通",q:"承諾不必很多，說到做到最重要。",s:"答應別人的事，要記得努力做到。",e:"答應幫忙整理教室，就在下課前完成。",a:"鼓勵合理承諾、明確期限與主動回報。",r:"我最近答應了什麼？是否需要主動更新進度？"},
+{c:"自我成長",q:"每天一點點，時間會替努力累積成果。",s:"不用一次做很多，每天做一點就會進步。",e:"每天讀一頁書，一個月後就累積不少內容。",a:"以微習慣降低啟動門檻，強化持續性。",r:"我想建立哪一個每天五分鐘就能開始的習慣？"},
+{c:"自我成長",q:"先開始，再慢慢修正，比一直等待完美更有用。",s:"不用等到完全準備好才開始。",e:"先寫下作文大綱，再逐步修改成完整文章。",a:"採取原型思維，透過行動取得回饋。",r:"我可以先完成哪個不完美但可行的版本？"},
+{c:"自我成長",q:"努力不是一直硬撐，也包括知道何時休息。",s:"累了休息一下，才能走得更久。",e:"運動練習時補充水分、適度休息，再繼續練習。",a:"將休息視為持續表現與身心健康的一部分。",r:"我的身體或心情正在提醒我什麼？"},
+{c:"自我成長",q:"錯誤是回饋，不是標籤。",s:"做錯一題代表這題還要學，不代表你不好。",e:"數學計算錯誤，找出是哪一步出問題再練習。",a:"以成長型回饋取代人格標籤。",r:"我能從最近一個錯誤找到什麼線索？"},
+{c:"自我成長",q:"把大目標拆小，路就會變得清楚。",s:"大事情分成幾個小步驟，就比較容易開始。",e:"準備演講分成找資料、寫稿、練習和上台。",a:"運用里程碑與可觀察行動提升執行力。",r:"我的目標可以拆成哪三個小步驟？"},
+{c:"自我成長",q:"真正的學習，是能把知道的事用在生活裡。",s:"學到的知識，試著在日常生活中使用。",e:"學會分類垃圾後，在家裡實際做好回收。",a:"從知識理解走向情境遷移與行動實踐。",r:"我最近學到什麼，可以在今天用出來？"},
+{c:"自我成長",q:"勇敢提問，是對自己的學習負責。",s:"不懂就問，是認真學習的表現。",e:"聽不懂自然課的實驗步驟，請老師再示範一次。",a:"鼓勵提問文化，讓學生主動監控理解。",r:"我可以把哪個模糊的地方變成一個清楚問題？"},
+{c:"自我成長",q:"選擇比努力更需要方向。",s:"努力之前，先想想自己要去哪裡。",e:"想提高閱讀能力，先選適合自己程度的書。",a:"協助設定具體、可衡量且有意義的目標。",r:"我努力的方向，和我真正想要的結果一致嗎？"},
+{c:"自我成長",q:"不怕慢慢來，只怕忘了為什麼出發。",s:"進步慢沒關係，記得自己為什麼想做好這件事。",e:"練習游泳遇到瓶頸，想起自己希望學會安全游泳。",a:"以價值與目的維持長期動機。",r:"這個目標對我有什麼重要意義？"},
+{c:"自我成長",q:"閱讀讓我們借用別人的經驗，少走一些摸索的路。",s:"讀故事和書，可以學到別人的想法與方法。",e:"讀到角色解決問題的方法，試著用在自己的生活。",a:"以閱讀促進觀點取替、知識建構與反思。",r:"最近讀到哪個觀點，改變了我的想法？"},
+{c:"情緒管理",q:"先照顧感受，再處理事情。",s:"心裡很難過時，先讓自己舒服一點，再想辦法。",e:"比賽輸了很失望，先找人聊聊，再回顧比賽過程。",a:"先回應情緒需求，再進行問題解決。",r:"我需要先被理解，還是已經準備好找方法？"},
+{c:"情緒管理",q:"深呼吸不能解決所有問題，但能幫助我們準備好面對問題。",s:"慢慢呼吸，讓身體和心情先穩定下來。",e:"上台前緊張，慢慢吸氣、吐氣，再開始說話。",a:"將呼吸作為短暫調節工具，不把它當成唯一解方。",r:"除了深呼吸，還有哪些方法能幫助我安定？"},
+{c:"情緒管理",q:"感受沒有好壞，行為需要負責。",s:"生氣不是錯，但不能因為生氣就傷害別人。",e:"可以說「我很生氣」，但不能推人或罵人。",a:"協助區分情緒接納與行為界線。",r:"我可以用什麼不傷人的方式表達強烈情緒？"},
+{c:"情緒管理",q:"不必假裝沒事，願意求助也是勇敢。",s:"遇到困難可以告訴信任的大人或朋友。",e:"被同學排擠時，找導師或家長說明，不必自己忍耐。",a:"建立安全求助網絡，避免把忍耐誤認為堅強。",r:"我信任的三位求助對象是誰？"},
+{c:"情緒管理",q:"心情像天氣，會變化，也會過去。",s:"現在很難過，不代表一直都會這麼難過。",e:"今天和朋友吵架很傷心，經過休息與溝通，心情可能慢慢好轉。",a:"協助辨識情緒的暫時性，避免災難化解讀。",r:"當情緒很強烈時，我可以提醒自己什麼？"},
+{c:"情緒管理",q:"把感受說清楚，比用行為發洩更容易被理解。",s:"說出你怎麼了，別人比較知道怎麼幫你。",e:"說「我擔心輪不到我」，比直接推擠更能表達需要。",a:"練習以我訊息表達感受、情境與需求。",r:"我可以用「我覺得……因為……我希望……」說什麼？"},
+{c:"情緒管理",q:"有時候最好的進步，是允許自己慢一點。",s:"累了就休息，不需要一直跟別人一樣快。",e:"作業很多時先排順序，一項一項完成。",a:"協助辨識負荷與優先順序，預防耗竭。",r:"我是否把太多事情排在同一時間？"},
+{c:"善良與界線",q:"尊重別人的不同，也珍惜自己的不同。",s:"每個人都有自己的特色，不需要全部一樣。",e:"同學穿著、興趣或家庭習慣不同，都值得尊重。",a:"將多元差異轉化為理解與尊重的學習機會。",r:"我有哪些和別人不同、值得珍惜的地方？"},
+{c:"善良與界線",q:"真正的勇敢，是在需要時為自己和別人發聲。",s:"看到不公平的事，可以用安全的方法求助。",e:"有人一直嘲笑同學，可以陪伴受害者並告訴老師。",a:"培養旁觀者介入能力，同時優先確保安全。",r:"遇到不公平時，我能採取哪些安全行動？"},
+{c:"善良與界線",q:"幫忙之前，先問對方需不需要。",s:"想幫助別人很好，也要尊重他想怎麼做。",e:"看到同學自己整理書包，可以先問「需要我幫忙嗎？」",a:"助人應尊重自主性，避免好意變成控制。",r:"我如何確認對方真正需要什麼？"},
+{c:"善良與界線",q:"公平不是每個人都得到一樣，而是每個人得到需要的支持。",s:"每個人情況不同，有時需要不同的幫忙。",e:"有人視力較弱，老師安排他坐前面，是提供適合的支持。",a:"引導理解公平、平等與合理調整的差異。",r:"什麼樣的支持能讓每個人更有機會參與？"},
+{c:"善良與界線",q:"不取笑別人的弱點，是一種力量。",s:"別拿別人的缺點開玩笑，讓人安心很重要。",e:"不模仿同學說話方式來逗大家笑。",a:"建立反羞辱、反霸凌的班級文化。",r:"我的玩笑是否可能讓別人受傷？"},
+{c:"善良與界線",q:"願意分享，也要尊重物品的主人。",s:"分享很棒，但別人的東西要先問過才能使用。",e:"想玩同學的玩具，先徵求同意並愛惜使用。",a:"在慷慨與物權界線間取得平衡。",r:"我如何表達分享意願，也尊重別人的選擇？"},
+{c:"善良與界線",q:"守住原則，不需要提高音量。",s:"堅持正確的事，可以平靜而清楚地說明。",e:"同學邀請你作弊，可以堅定說不並離開。",a:"示範堅定、尊重且不升高衝突的拒絕方式。",r:"我能用哪一句簡短的話表達自己的原則？"},
+{c:"善良與界線",q:"每個人都值得被好好對待，包括自己。",s:"照顧別人，也別忘了照顧自己的身體和心情。",e:"不舒服時告訴大人，不勉強自己參加活動。",a:"將自我尊重納入同理教育與安全教育。",r:"我今天做了哪件照顧自己的事？"},
+{c:"家庭與親情",q:"一句好好說的話，可以讓家更靠近。",s:"用溫和的方式說出需要，家人比較容易理解。",e:"想請家人幫忙時說「可以陪我看一下嗎？」",a:"示範具體請求與正向溝通。",r:"我可以把哪句抱怨改成清楚的請求？"},
+{c:"家庭與親情",q:"家人不一定想法相同，但可以練習彼此理解。",s:"家人也會有不同意見，可以好好討論。",e:"週末出遊地點不同，輪流說理由後一起選擇。",a:"以家庭會議與輪流表達促進協商。",r:"家人意見不同時，我可以先理解哪個需求？"},
+{c:"家庭與親情",q:"陪孩子長大，也讓自己持續學習。",s:"大人也可以和孩子一起學新東西。",e:"親子一起學做一道菜，互相分享方法。",a:"鼓勵共同學習與非評價式陪伴。",r:"最近我和孩子一起學了什麼？"},
+{c:"家庭與親情",q:"關心不只是問成績，也問問今天過得如何。",s:"除了功課，也可以聊聊孩子的心情和朋友。",e:"晚餐時問「今天有沒有一件讓你開心的事？」",a:"將親子對話從績效導向擴展到生活與情緒。",r:"我今天真正了解家人的哪一件事？"},
+{c:"家庭與親情",q:"願意承認自己也會犯錯，是家庭互信的開始。",s:"大人做錯事，也可以向孩子道歉。",e:"不小心對孩子大聲說話，冷靜後說明並道歉。",a:"以成人示範修復關係，建立互信與責任感。",r:"我是否有一件需要向家人修復的事？"},
+{c:"家庭與親情",q:"家是練習愛與尊重的地方。",s:"在家裡也要練習輪流、傾聽和互相幫忙。",e:"家事一起分工，不把所有工作留給一個人。",a:"透過家庭分工培養責任、合作與公平。",r:"我可以固定承擔哪一項家庭任務？"},
+{c:"家庭與親情",q:"陪伴的品質，藏在願意放下手邊事情的那一刻。",s:"和家人說話時，看看對方、聽他說完。",e:"孩子分享學校趣事時，家長暫停滑手機專心聽。",a:"以專注回應提升關係中的情緒連結。",r:"我可以安排哪一段專心陪伴的時間？"},
+{c:"家庭與親情",q:"感謝日常的小事，會讓幸福更容易被看見。",s:"有人煮飯、接送或整理家裡，都值得感謝。",e:"睡前說出今天想感謝家人的一件事。",a:"透過感恩練習增進正向情緒與家庭連結。",r:"今天家人為我做了哪件小事？"},
+{c:"工作與領導",q:"好的帶領，是讓每個人都能發揮所長。",s:"不是只有一個人厲害，而是讓大家都有機會做好。",e:"分組時讓擅長畫畫、寫字、報告的人各展所長。",a:"依成員優勢設計任務，提升參與感與效能。",r:"我是否看見團隊裡每個人的長處？"},
+{c:"工作與領導",q:"先把期待說清楚，合作才有共同方向。",s:"一起做事前，先說好要完成什麼。",e:"小組先確認報告格式、分工和完成時間。",a:"透過明確目標、角色與期限減少合作摩擦。",r:"我們是否對成果和分工有共同理解？"},
+{c:"工作與領導",q:"真正的負責，是遇到困難時願意回報，而不是消失。",s:"做不到時要早點說，大家才能一起想辦法。",e:"忘了帶活動材料，先告訴老師並討論替代方案。",a:"建立及早通報、風險揭露與共同解決文化。",r:"我是否需要提早告知別人一個困難？"},
+{c:"工作與領導",q:"給人回饋，是幫助他進步，不是證明自己比較厲害。",s:"提醒別人時，說清楚可以怎麼改。",e:"說「這張海報標題可以再大一點」，比「很難看」有用。",a:"採用具體、可行且尊重的回饋語言。",r:"我的回饋是否讓對方知道下一步怎麼做？"},
+{c:"工作與領導",q:"團隊的信任，來自一次次可靠的小行動。",s:"答應的小事也要做到，別人才會相信你。",e:"每天準時完成值日工作，讓同學放心。",a:"以可預期行動累積團隊信任。",r:"我今天做了哪件讓夥伴安心的小事？"},
+{c:"工作與領導",q:"有能力的人解決問題，有格局的人也培養解決問題的人。",s:"不只自己做，也教別人學會怎麼做。",e:"會整理圖書的同學示範方法，讓更多人輪流負責。",a:"從代辦轉向賦能，建立可持續的團隊能力。",r:"我能把哪一項能力分享給別人？"},
+{c:"工作與領導",q:"遇到不同意見，先找共同目標。",s:"先想想大家都希望完成什麼，再討論方法。",e:"小組都想做好表演，先確認共同目標再決定曲目。",a:"以共同目標作為協調立場差異的起點。",r:"我們真正共同在意的結果是什麼？"},
+{c:"工作與領導",q:"尊重專業，也願意跨出自己的舒適圈。",s:"每個人都有擅長的事，也可以互相學習。",e:"請教同學如何剪輯影片，再練習自己操作。",a:"促進專業互補與跨域學習。",r:"我可以向誰請教一項自己不熟悉的能力？"},
+{c:"自渡與渡人",q:"先把自己的生活整理好，才有餘裕照顧他人。",s:"睡好、吃好、安排好事情，才有精神幫助別人。",e:"先完成自己的值日，再協助同學整理教室。",a:"以自我管理作為助人與承擔責任的基礎。",r:"我最近哪一個生活習慣需要先整理？"},
+{c:"自渡與渡人",q:"分享經驗，不是替別人走路，而是讓他看見更多道路。",s:"可以給別人建議，但最後還是讓他自己選擇。",e:"告訴朋友你準備考試的方法，讓他挑適合自己的方式。",a:"助人時提供選項與支持，尊重對方自主性。",r:"我如何提供幫助而不替別人做決定？"},
+{c:"自渡與渡人",q:"看見別人的難處，願意多一點理解。",s:"別人表現不好時，先想想他是不是遇到困難。",e:"同學今天不太說話，可以關心他是否需要陪伴。",a:"培養同理觀察，但避免擅自推測或貼標籤。",r:"我可以如何關心對方，又不讓他感到被逼問？"},
+{c:"自渡與渡人",q:"把善意變成行動，世界就會多一點光。",s:"心裡想幫忙很好，真的做一件小事更好。",e:"看見地上垃圾，安全地撿起並丟進垃圾桶。",a:"鼓勵可持續、可實踐的公民行動。",r:"今天我能完成哪一件小小的善意行動？"},
+{c:"自渡與渡人",q:"真正的影響力，是讓人因為遇見你而更有力量。",s:"幫助別人相信自己也做得到。",e:"同學不敢上台，陪他練習並給予具體鼓勵。",a:"以支持性回饋提升他人自我效能。",r:"我曾經如何鼓勵別人？對方有什麼改變？"},
+{c:"自渡與渡人",q:"渡人不是替人承擔一切，而是陪他找到自己的力量。",s:"幫助朋友想辦法，也讓他自己試著做。",e:"陪同學找回遺失物的線索，而不是直接替他完成所有事。",a:"提供鷹架與支持，逐步培養對方自主能力。",r:"我可以怎麼陪伴，而不是代替對方？"},
+{c:"自渡與渡人",q:"有餘力時伸出手，沒餘力時也要誠實照顧自己。",s:"幫忙很好，但累了也可以先休息。",e:"今天身體不舒服，先告訴同學無法代班並協調替代人選。",a:"避免助人耗竭，尊重能力與可用資源。",r:"我目前有多少餘力可以幫助別人？"},
+{c:"自渡與渡人",q:"把學到的智慧傳出去，讓善意持續發生。",s:"學會一件好方法，也可以分享給更多人。",e:"學會整理書桌的方法後，和家人分享。",a:"將個人學習轉化為社群共享與正向擴散。",r:"我想分享哪一個能讓生活更好的方法？"}
 ];
 const cats=["全部","格局與修養","眼界與格局","放下與止損","人際與溝通","自我成長","情緒管理","善良與界線","家庭與親情","工作與領導","自渡與渡人"];
 const prompts=["今天遇到不順心的事時，我可以怎麼讓自己先冷靜下來？","最近我有沒有真正聽懂一個人的想法？","我可以為身邊的人做哪一件小小的好事？","遇到意見不同時，我能先問哪一個問題？","今天我比昨天多進步了哪一點？","有什麼事情值得我堅持？又有什麼事情可以放下？","我可以怎麼表達拒絕，同時尊重對方？","今天我想感謝誰？我會怎麼讓他知道？","當我犯錯時，我能如何負責並重新開始？","我希望別人如何對待我？我也能如何對待別人？"];
@@ -105,16 +225,59 @@ function dayIndex(){const d=new Date();return Math.floor((Date.UTC(d.getFullYear
 function initDaily(){currentDaily=data[dayIndex()%data.length];document.getElementById("dailyQuote").textContent=currentDaily.q;document.getElementById("dailyNote").textContent=currentDaily.s}
 function renderChips(){document.getElementById("chips").innerHTML=cats.map(c=>`<button class="chip ${c===active?"active":""}" onclick="setCat(${JSON.stringify(c)})">${c}</button>`).join("")}
 function setCat(c){active=c;renderChips();renderCards()}
-function renderCards(){const q=document.getElementById("search").value.trim().toLowerCase(),aud=document.getElementById("audience").value,onlySaved=location.hash==="#saved";let list=data.map((x,i)=>({...x,i})).filter(x=>(active==="全部"||x.c===active)&&(!onlySaved||saved().includes(x.i))&&(!q||[x.q,x.s,x.e,x.a,x.c].join(" ").toLowerCase().includes(q)));document.getElementById("count").textContent=`顯示 ${list.length} 則智慧`;document.getElementById("cards").innerHTML=list.length?list.map(x=>`<article class="quote-card"><div class="card-top"><span class="category">${x.c}</span><button class="heart ${saved().includes(x.i)?"saved":""}" aria-label="收藏" onclick="toggleSave(${x.i})">${saved().includes(x.i)?"♥":"♡"}</button></div><blockquote>「${x.q}」</blockquote><p class="explain">${aud==="student"?x.s:aud==="adult"?x.a:x.s}</p><div class="example"><b>${aud==="adult"?"引導思考":"生活例子"}</b><br>${aud==="adult"?x.r:x.e}</div><div class="card-actions"><button class="textbtn" onclick="openDetail(${x.i})">閱讀完整解說 ↗</button><button class="textbtn" onclick="copyText(${x.i})">複製</button></div></article>`).join(""):`<div class="empty">找不到符合條件的內容。試試其他關鍵字或分類吧！</div>`}
-function toggleSave(i){let ids=saved();ids=ids.includes(i)?ids.filter(x=>x!==i):[...ids,i];persist(ids);renderCards()}
+function ageLens(x,band){
+ if(band==="lower")return {label:"低年級練習",meaning:`${x.s} 可以先從看得見、做得到的小事開始。`,task:`試著做一件事：${x.e}`,question:"如果是我，我會怎麼做？我可以先做哪一個小動作？",skill:"認識感受、理解簡單規則、練習友善行動"};
+ if(band==="upper")return {label:"高年級思辨",meaning:`${x.s} 想一想：不同的人可能有不同的感受與理由。`,task:`把這個想法帶進生活：${x.e}`,question:`${x.r} 如果別人有不同看法，我能如何理解並說明自己的選擇？`,skill:"觀點取替、價值判斷、自主決策與行動"};
+ return {label:"中年級思考",meaning:`${x.s} 遇到類似情境時，可以先停下來想一想，再選擇合適的做法。`,task:`生活情境：${x.e}`,question:`${x.r} 你會選擇哪一種做法？為什麼？`,skill:"辨識情境、比較方法、說明理由"};
+}
+function renderCards(){const q=document.getElementById("search").value.trim().toLowerCase(),aud=document.getElementById("audience").value,band=document.getElementById("gradeBand").value,onlySaved=location.hash==="#saved";let list=data.map((x,i)=>({...x,i})).filter(x=>(active==="全部"||x.c===active)&&(!onlySaved||saved().includes(x.i))&&(!q||[x.q,x.s,x.e,x.a,x.c].join(" ").toLowerCase().includes(q)));document.getElementById("count").textContent=`顯示 ${list.length} 則智慧 · 共 ${data.length} 則`;document.getElementById("cards").innerHTML=list.length?list.map(x=>{const lens=ageLens(x,band);return `<article class="quote-card"><div class="card-top"><span class="category">${x.c}</span><button class="heart ${saved().includes(x.i)?"saved":""}" aria-label="收藏" onclick="toggleSave(${x.i})">${saved().includes(x.i)?"♥":"♡"}</button></div><blockquote>「${x.q}」</blockquote><p class="explain">${aud==="adult"?x.a:aud==="all"?x.s:lens.meaning}</p><div class="example"><b>${aud==="adult"?"帶領提問":aud==="all"?"生活例子":lens.label}</b><br>${aud==="adult"?x.r:aud==="all"?x.e:lens.task}</div><div class="card-actions"><button class="textbtn" onclick="openDetail(${x.i})">閱讀完整解說 ↗</button><button class="textbtn" onclick="copyText(${x.i})">複製</button></div></article>`}).join(""):`<div class="empty">找不到符合條件的內容。試試其他關鍵字或分類吧！</div>`}
+function toggleSave(i){let ids=saved();ids=ids.includes(i)?ids.filter(x=>x!==i):[...ids,i];persist(ids);renderCards();if(document.getElementById("journalCount"))renderJournal()}
 function copyText(i){const x=data[i];const t=`${x.q}\n\n生活解說：${x.s}\n生活例子：${x.e}\n反思問題：${x.r}\n— 人生智慧小學堂`;navigator.clipboard?.writeText(t).then(()=>alert("已複製金句與生活提醒！")).catch(()=>alert(t))}
 function copyDaily(){navigator.clipboard?.writeText(currentDaily.q).then(()=>alert("已複製今日金句！")).catch(()=>alert(currentDaily.q))}
 function shareDaily(){if(navigator.share)navigator.share({title:"人生智慧小學堂",text:currentDaily.q,url:location.href});else copyDaily()}
 function showRandom(){const x=data[Math.floor(Math.random()*data.length)];document.getElementById("modalTitle").textContent=x.q;document.getElementById("modalBody").innerHTML=`<p>${x.s}</p><p><b>生活例子：</b>${x.e}</p><p><b>想一想：</b>${x.r}</p>`;document.getElementById("modal").classList.add("show")}
-function openDetail(i){const x=data[i];document.getElementById("modalTitle").textContent=x.q;document.getElementById("modalBody").innerHTML=`<p><b>給學生的解說</b><br>${x.s}</p><p><b>生活例子</b><br>${x.e}</p><p><b>給教師與家長的提醒</b><br>${x.a}</p><p><b>反思問題</b><br>${x.r}</p><button class="btn" onclick="toggleSave(${i});closeModal()">收藏這句</button>`;document.getElementById("modal").classList.add("show")}
+function openDetail(i){const x=data[i],band=document.getElementById("gradeBand").value,lens=ageLens(x,band);document.getElementById("modalTitle").textContent=x.q;document.getElementById("modalBody").innerHTML=`<p><b>${lens.label}｜理解這句話</b><br>${lens.meaning}</p><p><b>生活情境與行動</b><br>${lens.task}</p><p><b>想一想</b><br>${lens.question}</p><p><b>本階段練習能力</b><br>${lens.skill}</p><hr><p><b>教師／家長引導提醒</b><br>${x.a}</p><p><b>親子或班級對話</b><br>「你曾經遇過類似的事情嗎？」、「當時你有什麼感受？」、「下次你想試試哪一種做法？」先聆聽孩子的想法，再陪他整理選擇。</p><p><b>延伸反思</b><br>${x.r}</p><button class="btn" onclick="toggleSave(${i});closeModal()">收藏這句</button>`;document.getElementById("modal").classList.add("show")}
 function closeModal(){document.getElementById("modal").classList.remove("show")}
 function newPrompt(){const p=prompts[Math.floor(Math.random()*prompts.length)];document.getElementById("promptText").textContent=p;document.getElementById("promptHint").textContent="不用急著找到標準答案，先想一個可以實踐的小行動。"}
-document.getElementById("search").addEventListener("input",renderCards);document.getElementById("audience").addEventListener("change",renderCards);window.addEventListener("hashchange",()=>{if(location.hash==="#saved"){active="全部";renderChips()}renderCards()});
-document.getElementById("year").textContent=new Date().getFullYear();initDaily();renderChips();renderCards();
+
+const weeklyChallenges=[
+ {title:"先聽，再表達",desc:"這週練習在說出自己的想法前，先完整聽完一個人的分享。試著用一句話確認自己聽懂了什麼。",action:"我先聽完對方的話，再說出自己的想法。"},
+ {title:"每天一個友善行動",desc:"這週主動做一件讓別人感到被尊重或被支持的小事，不求回報，也不勉強自己。",action:"我主動關心或幫助了一個人。"},
+ {title:"情緒暫停練習",desc:"當自己生氣、緊張或失望時，先停一下、深呼吸，再選擇適合的回應方式。",action:"我在情緒來時先暫停，再決定怎麼做。"},
+ {title:"把錯誤變成學習",desc:"遇到一件不如預期的事，試著說出自己學到什麼，以及下一次想調整哪一步。",action:"我承認問題，並找到一個改進方法。"},
+ {title:"感謝說出口",desc:"這週找一個機會，具體告訴某個人：你感謝他做了什麼，以及這件事帶給你的感受。",action:"我向一個人表達具體的感謝。"},
+ {title:"勇敢而有禮貌地說不",desc:"當遇到不舒服或不合理的要求，練習清楚表達界線；必要時向可信任的大人求助。",action:"我用尊重的方式表達自己的界線。"},
+ {title:"每天進步一小步",desc:"選一件自己想進步的事，每天練習一點點，並留意努力帶來的改變。",action:"我為自己的目標完成了一次練習。"}
+];
+const journalKey="lifeWisdomJournalV1", challengeKey="lifeWisdomChallengeV1";
+function weekKey(){const d=new Date();const jan=new Date(d.getFullYear(),0,1);return `${d.getFullYear()}-W${Math.ceil((((d-jan)/86400000)+jan.getDay()+1)/7)}`}
+function currentChallenge(){const n=Math.floor(Date.now()/604800000);return weeklyChallenges[n%weeklyChallenges.length]}
+function getJournal(){try{return JSON.parse(localStorage.getItem(journalKey)||"[]")}catch{return[]}}
+function getChallengeState(){try{return JSON.parse(localStorage.getItem(challengeKey)||"{}")}catch{return{}}}
+function safeText(v){return String(v??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]))}
+function initPractice(){const c=currentChallenge(),state=getChallengeState(),done=state.week===weekKey()&&state.done;document.getElementById("weeklyTitle").textContent=c.title;document.getElementById("weeklyDesc").textContent=c.desc;document.getElementById("weeklyWeek").textContent="本週代碼："+weekKey();document.getElementById("weeklyStatus").textContent=done?"已完成 ✓":"尚未完成";document.getElementById("weeklyStatus").classList.toggle("done",!!done);document.getElementById("weeklyNote").value=state.week===weekKey()?(state.note||""):"";document.getElementById("weeklyDone").textContent=done?"更新本週紀錄":"完成本週挑戰";document.getElementById("journalQuote").innerHTML=data.map((x,i)=>`<option value="${i}">${safeText(x.q)}</option>`).join("");renderJournal()}
+function completeWeekly(){const note=document.getElementById("weeklyNote").value.trim();if(!note){alert("請先寫下一個實際行動或練習心得，再完成挑戰。");return}const old=getChallengeState(),history=Array.isArray(old.history)?old.history:[];const item={week:weekKey(),title:currentChallenge().title,note,updated:new Date().toISOString()};const idx=history.findIndex(x=>x.week===weekKey());if(idx>=0)history[idx]=item;else history.unshift(item);localStorage.setItem(challengeKey,JSON.stringify({...old,...item,done:true,history}));initPractice()}
+function saveJournal(){const action=document.getElementById("journalAction").value.trim(),feeling=document.getElementById("journalFeeling").value.trim();if(!action){alert("請先寫下你做了什麼，或想嘗試什麼。");return}const entries=getJournal();entries.unshift({id:Date.now(),date:new Date().toISOString(),quote:data[Number(document.getElementById("journalQuote").value)]?.q||"生活實踐",action,feeling});localStorage.setItem(journalKey,JSON.stringify(entries));document.getElementById("journalAction").value="";document.getElementById("journalFeeling").value="";renderJournal();alert("已儲存這次成長紀錄！")}
+function renderJournal(){const entries=getJournal(),state=getChallengeState(),done=Array.isArray(state.history)?state.history.length:(state.done?1:0);document.getElementById("journalCount").textContent=entries.length;document.getElementById("savedCount").textContent=saved().length;document.getElementById("challengeCount").textContent=done;document.getElementById("journalList").innerHTML=entries.length?entries.slice(0,8).map(e=>`<div class="journal-entry"><time>${safeText(new Date(e.date).toLocaleDateString("zh-TW"))}</time><b>${safeText(e.quote)}</b><p>${safeText(e.action)}</p>${e.feeling?`<p>感受：${safeText(e.feeling)}</p>`:""}<button class="entry-delete" onclick="deleteJournal(${Number(e.id)})">刪除此筆</button></div>`).join(""):`<p class="empty-note">完成一次實踐後，紀錄就會出現在這裡。</p>`}
+function deleteJournal(id){if(!confirm("確定刪除這筆成長紀錄？"))return;localStorage.setItem(journalKey,JSON.stringify(getJournal().filter(e=>e.id!==id)));renderJournal()}
+function clearJournal(){if(!confirm("確定清除所有成長筆記？此動作無法復原。建議先匯出備份。"))return;localStorage.removeItem(journalKey);renderJournal()}
+function exportJournal(){const entries=getJournal(),state=getChallengeState(),payload={exportedAt:new Date().toISOString(),journal:entries,weeklyChallenge:state,savedQuoteIndexes:saved()};const blob=new Blob([JSON.stringify(payload,null,2)],{type:"application/json;charset=utf-8"}),url=URL.createObjectURL(blob),a=document.createElement("a");a.href=url;a.download="人生智慧小學堂_學習紀錄備份.json";a.click();URL.revokeObjectURL(url)}
+function printToolkit(){const w=window.open("","_blank");if(!w){alert("瀏覽器阻擋了列印視窗，請允許彈出視窗後再試。 ");return}w.document.write(`<!doctype html><html lang="zh-Hant"><meta charset="utf-8"><title>人生智慧小學堂｜親師共學引導單</title><style>body{font-family: sans-serif;line-height:1.8;max-width:760px;margin:40px auto;color:#26372f}h1{color:#496b58}section{border:1px solid #ccc;border-radius:12px;padding:16px;margin:14px 0}.line{border-bottom:1px solid #aaa;height:34px}</style><h1>人生智慧小學堂｜親師共學引導單</h1><p>讀一句、懂一理、做一事。每次約 5 分鐘，重點是聆聽與實踐，不追求標準答案。</p><section><h2>班級晨光 5 分鐘</h2><p>① 讀金句 1 分鐘　② 連結經驗 1 分鐘　③ 討論選擇 2 分鐘　④ 寫下一個行動 1 分鐘。</p></section><section><h2>親子共讀對話</h2><p>今天哪件事讓你印象深刻？你當時怎麼處理？如果再一次，你還想怎麼做？</p></section><section><h2>我的本週智慧行動</h2><p>本週金句／挑戰：</p><div class="line"></div><p>我想實踐的行動：</p><div class="line"></div><div class="line"></div><p>我做到了什麼／學到什麼：</p><div class="line"></div><div class="line"></div></section><p>提醒：肯定具體努力，不比較孩子；若涉及持續困擾或安全議題，應尋求可信任成人協助。</p><script>window.onload=()=>window.print()<\/script></html>`);w.document.close()}
+
+
+const selMap={
+ "格局與修養":"自我管理","眼界與格局":"負責任的決定","放下與止損":"自我管理","人際與溝通":"人際技巧","自我成長":"自我覺察","情緒管理":"自我管理","善良與界線":"社會覺察","家庭與親情":"人際技巧","工作與領導":"負責任的決定","自渡與渡人":"社會覺察"
+};
+function lessonLens(x,band){const l=ageLens(x,band);const tasks={lower:"請學生畫出或說出一個可以做到的小行動，再和同伴分享。",middle:"請學生用「情境—選擇—結果」整理一次生活經驗，並提出另一種做法。",upper:"請學生比較不同立場與可能後果，提出有理由、兼顧自己與他人的行動方案。"};const questions={lower:"如果你遇到這件事，你會怎麼做？可以請誰幫忙？",middle:"當時有哪些選擇？你的做法會帶來什麼影響？",upper:"不同的人可能怎麼看這件事？如何兼顧原則、關係與界線？"};return {...l,task:tasks[band],question:questions[band]}}
+function lessonMarkup(i){const x=data[i],band=document.getElementById('lessonGrade').value,l=lessonLens(x,band),skill=selMap[x.c]||'自我覺察';return `<article class="lesson-card"><div class="lesson-meta">${safeText(x.c)} · ${safeText(skill)} · 10–15 分鐘</div><h3>「${safeText(x.q)}」</h3><p>${safeText(l.meaning)}</p><button class="textbtn" onclick="openLesson(${i})">查看教學流程與學習單 ↗</button></article>`}
+function renderLessons(){const q=document.getElementById('lessonSearch').value.trim().toLowerCase(),skill=document.getElementById('lessonSkill').value,band=document.getElementById('lessonGrade').value;const list=data.map((x,i)=>({x,i})).filter(({x})=>(skill==='all'||(selMap[x.c]||'自我覺察')===skill)&&(!q||[x.q,x.c,x.s,x.e,x.a].join(' ').toLowerCase().includes(q)));document.getElementById('lessonCount').textContent=`目前顯示 ${list.length} 個教學活動草案；每則金句可依三個年段調整，共可形成 ${data.length*3} 種分齡活動版本。`;document.getElementById('lessonCards').innerHTML=list.length?list.map(({i})=>lessonMarkup(i)).join(''):'<div class="empty">找不到符合條件的教學活動，請調整搜尋文字或能力分類。</div>'}
+function openLesson(i){const x=data[i],band=document.getElementById('lessonGrade').value,l=lessonLens(x,band),skill=selMap[x.c]||'自我覺察',bandName={lower:'低年級（一、二年級）',middle:'中年級（三、四年級）',upper:'高年級（五、六年級）'}[band];const html=`<p><b>適用年段：</b>${bandName}　<b>建議時間：</b>10–15 分鐘</p><p><b>核心 SEL 能力：</b>${skill}</p><p><b>學習目標</b><br>1. 能用自己的話說明金句的意思。<br>2. 能連結一個生活經驗，辨識其中的感受或需要。<br>3. 能提出一項具體、可行且尊重自己與他人的行動。</p><p><b>一、讀一句（2 分鐘）</b><br>教師朗讀：「${safeText(x.q)}」請學生圈出最有感覺的一個詞，說說為什麼。</p><p><b>二、連結經驗（3 分鐘）</b><br>${safeText(l.meaning)}<br>引導語：${safeText(x.e)}</p><p><b>三、思考與討論（4 分鐘）</b><br>${safeText(l.question)}<br>教師追問：還有沒有其他可能？這個選擇會如何影響自己和別人？</p><p><b>四、行動練習（3 分鐘）</b><br>${safeText(l.task)}</p><p><b>五、回顧反思（2 分鐘）</b><br>${safeText(x.r)}</p><div class="lesson-sheet"><b>學生學習單｜我的智慧行動</b><p>今天的金句：${safeText(x.q)}</p><p>我想到的生活情境：</p><div class="write-line"></div><div class="write-line"></div><p>我願意嘗試的一個行動：</p><div class="write-line"></div><p>我需要的支持或協助：</p><div class="write-line"></div><p>實踐後，我發現／學到：</p><div class="write-line"></div><div class="write-line"></div></div><p><b>教師／家長提醒</b><br>${safeText(x.a)}<br>討論時尊重學生不同經驗，不要求公開私人事件；涉及安全或持續困擾時，依校內流程提供支持。</p><button class="btn" onclick="printOneLesson(${i})">列印這份教案與學習單</button>`;document.getElementById('modalTitle').textContent='教學活動｜'+x.q;document.getElementById('modalBody').innerHTML=html;document.getElementById('modal').classList.add('show')}
+function printOneLesson(i){const x=data[i],band=document.getElementById('lessonGrade').value,l=lessonLens(x,band),skill=selMap[x.c]||'自我覺察';const content=`<h1>人生智慧小學堂｜微型教學活動</h1><h2>${safeText(x.q)}</h2><p>適用年段：${{lower:'低年級（一、二年級）',middle:'中年級（三、四年級）',upper:'高年級（五、六年級）'}[band]}｜核心 SEL：${skill}｜時間：10–15 分鐘</p><h3>學習目標</h3><p>理解金句、連結生活經驗、提出一項具體行動。</p><h3>教學流程</h3><ol><li>讀一句（2 分鐘）：朗讀金句，圈選有感覺的詞。</li><li>連結經驗（3 分鐘）：${safeText(l.meaning)}<br>${safeText(x.e)}</li><li>思考討論（4 分鐘）：${safeText(l.question)}</li><li>行動練習（3 分鐘）：${safeText(l.task)}</li><li>回顧反思（2 分鐘）：${safeText(x.r)}</li></ol><h3>學生學習單｜我的智慧行動</h3><p>今天的金句：${safeText(x.q)}</p><p>我想到的生活情境：</p><div class="line"></div><div class="line"></div><p>我願意嘗試的一個行動：</p><div class="line"></div><div class="line"></div><p>我需要的支持或協助：</p><div class="line"></div><p>實踐後，我發現／學到：</p><div class="line"></div><div class="line"></div><p>教師提醒：尊重不同經驗，不要求公開私人事件；涉及安全或持續困擾時，依校內流程提供支持。</p>`;printHtml('人生智慧小學堂｜教學活動',content)}
+function printHtml(title,content){const w=window.open('','_blank');if(!w){alert('請允許瀏覽器開啟列印視窗後再試。');return}w.document.write(`<!doctype html><html lang="zh-Hant"><meta charset="utf-8"><title>${title}</title><style>body{font-family:Arial,"Noto Sans TC",sans-serif;line-height:1.8;max-width:780px;margin:30px auto;padding:0 20px;color:#26372f}h1,h2{color:#496b58}.line{height:34px;border-bottom:1px solid #aaa}li{margin:8px 0}@media print{body{margin:12mm auto}}</style><body>${content}<script>window.onload=()=>window.print()<\/script></body></html>`);w.document.close()}
+function printLessonOverview(){const cards=data.map((x,i)=>`<section><h3>${i+1}. ${safeText(x.q)}</h3><p>分類：${safeText(x.c)}｜SEL：${safeText(selMap[x.c]||'自我覺察')}</p><p>生活連結：${safeText(x.e)}</p><p>反思問題：${safeText(x.r)}</p></section>`).join('');printHtml('人生智慧小學堂｜114則教學活動總覽',`<h1>人生智慧小學堂｜教學活動總覽</h1><p>以下為 114 則金句對應的教學活動起點，請依年段與班級需求調整。</p>${cards}`)}
+document.getElementById('lessonSearch').addEventListener('input',renderLessons);document.getElementById('lessonGrade').addEventListener('change',renderLessons);document.getElementById('lessonSkill').addEventListener('change',renderLessons);
+
+document.getElementById("search").addEventListener("input",renderCards);document.getElementById("audience").addEventListener("change",renderCards);document.getElementById("gradeBand").addEventListener("change",renderCards);window.addEventListener("hashchange",()=>{if(location.hash==="#saved"){active="全部";renderChips()}renderCards()});
+document.getElementById("year").textContent=new Date().getFullYear();initDaily();renderChips();renderCards();initPractice();renderLessons();
 </script>
 </body></html>
